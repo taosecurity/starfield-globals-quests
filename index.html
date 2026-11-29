@@ -7,7 +7,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Every global variable and quest in Starfield and its add-ons: IDs, starting values, quest stages with developer notes, and copyable console commands.">
 <style>
-/* House style (SiteStyle kit, 2026-11-29): theme, 240px menu, panels, What's new, footer, phone layout. */
+/* House style (2026-11-29): theme, 240px menu, panels, What's new, footer, phone layout. */
 :root {
   --bg: #f5f6f8; --surface: #ffffff; --panel2: #edf0f5; --fg: #1b2130; --muted: #5b6476; --line: #dce0e8; --accent: #2f56c9;
   --accent-soft: #e6ebfb; --mark: #fff1a8; --warn: #8a5a00; --warn-soft: #fff4d6; 
@@ -89,6 +89,7 @@ section.news { --h: 25; }
 .kind ul { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
 .kind strong { color: var(--fg); }
 .big { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+section.cat ul.big { padding: 0; gap: 4px; }
 .big li { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr) 6.5rem; gap: 8px; align-items: center; font-size: 14px; }
 .big .bar-o { height: 8px; background: var(--panel2); border-radius: 4px; overflow: hidden; }
 .big .bar-i { display: block; height: 100%; background: var(--accent); border-radius: 4px; min-width: 2px; }
@@ -260,7 +261,7 @@ tr.hit > td { background: var(--accent-soft); }
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">Starfield 1.16.244.0 &middot; base game + add-ons &middot; 3,711 globals &middot; 2,727 quests &middot; 20,688 stages &middot; built 2026-11-29 16:53 UTC</p>
+  <p class="eyebrow">Starfield 1.16.244.0 &middot; base game + add-ons &middot; 3,711 globals &middot; 2,727 quests &middot; 20,688 stages &middot; built 2026-11-29 17:03 UTC</p>
   <h1>Starfield Globals and Quests</h1>
   <p class="lede">This page lists every global variable and every quest in Starfield and its official add-ons, read straight from the game files. It gives their IDs, starting values and quest stages,
   with console commands ready to copy. Click any ID or command to copy it.</p>
@@ -971,9 +972,8 @@ tr.hit > td { background: var(--accent-soft); }
 })();
 </script>
 <script>
-/* SiteStyle house kit: spy.js (2026-11-29)
-   Lights the menu link of the section in view. This is the Development Hub's script (StarfieldEssentialsHub\build.py,
-   SPY, hub 0e274e3, after five code-review rounds) made generic. Inline it in a <script> at the end of <body>;
+/* Menu highlight (2026-11-29)
+   Lights the menu link of the section in view. It is the same script on every Richard Presents page. Inline it in a <script> at the end of <body>;
    it has no dependencies and changes nothing but the links' "active" class and aria-current.
 
    Settings, as attributes on the menu element (all optional):
