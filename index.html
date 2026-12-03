@@ -266,12 +266,12 @@ tr.hit > td { background: var(--accent-soft); }
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">Starfield 1.16.244.0 &middot; base game + add-ons &middot; 3,711 globals &middot; 2,727 quests &middot; 20,688 stages &middot; built 2026-12-03 17:14 UTC</p>
+  <p class="eyebrow">Starfield 1.16.244.0 &middot; base game + add-ons &middot; 3,711 globals &middot; 2,727 quests &middot; 20,688 stages &middot; built 2026-12-03 23:56 UTC</p>
   <h1>Starfield Globals and Quests</h1>
   <p class="lede">This page lists every global variable and every quest in Starfield and its official add-ons, read straight from the game files. It gives their IDs, starting values and quest stages,
   with console commands ready to copy. Click any ID or command to copy it.</p>
   <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a>, <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
-  <p class="byline">More Starfield tools and references are on the <a href="https://taosecurity.github.io/">Richard Presents Development Hub</a>.</p>
+  <p class="byline">More Starfield tools and references are on the <a href="https://taosecurity.github.io/" target="_blank" rel="noopener">Richard Presents Development Hub</a>.</p>
 </header>
 <section id="richards-mods" class="cat mods" style="--h: 350">
   <h2>Richard is modding</h2>
@@ -736,7 +736,7 @@ tr.hit > td { background: var(--accent-soft); }
     while (s.length < digits) s = '0' + s;
     return p + s;
   }
-  // a record with no editor ID carries this placeholder (tools/classify.py); commands then use the Form ID
+  // a record with no editor ID carries this placeholder; commands then use the Form ID
   var NOED = '(no editor ID)';
   function hasEd(e) { return !!e && e !== NOED; }
   function edCell(e, terms) { return hasEd(e) ? cp(e, 'Copy the editor ID', terms) : '<span class="more">' + hl(e || NOED, terms) + '</span>'; }
@@ -995,7 +995,7 @@ tr.hit > td { background: var(--accent-soft); }
    it has no dependencies and changes nothing but the links' "active" class and aria-current.
 
    Settings, as attributes on the menu element (all optional):
-     data-spy="a.sec"      which links inside the menu take part (default: every a[href^="#"]). The hub uses
+     data-spy="a.sec"      which links inside the menu take part (default: every a[href^="#"]). A page can use
                            a.sec so the indented card links never light up.
      data-spy-line="100"   how far from the top of the window, in px, a section's top must reach to count as
                            "in view" (default 100). Keep it larger than the sections' scroll-margin-top, so a
