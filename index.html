@@ -72,6 +72,11 @@ section.cat thead th { background: hsl(var(--h) var(--tint-th-s) var(--tint-th-l
 section.cat code, section.cat pre { background: hsl(var(--h) var(--tint-th-s) var(--tint-th-l)); }
 section.cat .kind code { background: var(--panel2); }
 section.news { --h: 25; }
+/* Richard is modding panel: hue 350, with a brighter rose in the dark theme. */
+section.mods { --h: 350; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) section.mods {
+  --tint-s: 42%; --tint-l: 24%; --tint-bd-s: 38%; --tint-bd-l: 35%; } }
+:root[data-theme="dark"] section.mods { --tint-s: 42%; --tint-l: 24%; --tint-bd-s: 38%; --tint-bd-l: 35%; }
 .fold { min-width: 0; }
 .fold > summary { cursor: pointer; list-style: none; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 12px;
   border-radius: 6px; padding: 2px 4px 6px; border-bottom: 1px solid hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l)); }
@@ -261,23 +266,31 @@ tr.hit > td { background: var(--accent-soft); }
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">Starfield 1.16.244.0 &middot; base game + add-ons &middot; 3,711 globals &middot; 2,727 quests &middot; 20,688 stages &middot; built 2026-11-30 15:13 UTC</p>
+  <p class="eyebrow">Starfield 1.16.244.0 &middot; base game + add-ons &middot; 3,711 globals &middot; 2,727 quests &middot; 20,688 stages &middot; built 2026-12-03 15:57 UTC</p>
   <h1>Starfield Globals and Quests</h1>
   <p class="lede">This page lists every global variable and every quest in Starfield and its official add-ons, read straight from the game files. It gives their IDs, starting values and quest stages,
   with console commands ready to copy. Click any ID or command to copy it.</p>
   <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a>, <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
   <p class="byline">More Starfield tools and references are on the <a href="https://taosecurity.github.io/">Richard Presents Development Hub</a>.</p>
 </header>
+<section id="richards-mods" class="cat mods" style="--h: 350">
+  <h2>Richard is modding</h2>
+  <ul>
+    <li>Try Richard's mods at <a href="https://creations.bethesda.net/en/starfield/all?author_displayname=taosecurity">Creations</a> and <a href="https://www.nexusmods.com/profile/taosecurity/mods">Nexus Mods</a>.</li>
+    <li>Need help with Richard's mods? Visit <a href="https://taosecurity.github.io/starfield-help-richard-help-you/">Help Richard Help You</a>.</li>
+  </ul>
+</section>
 <section id="news" class="cat news" style="--h: 25">
   <h2>What's new</h2>
   <ul>
+    <li><strong>2026-12-03.</strong> The page now has a Richard is modding panel that links to Richard's mods at Creations and Nexus Mods, and to Help Richard Help You.</li>
     <li><strong>2026-11-29.</strong> The page now has the same look as the other Richard Presents pages: the same menu, What's new panel, section panels and footer.</li>
     <li><strong>2026-11-21.</strong> The three globals with no editor ID now get console commands with their Form ID, and a changed load-order prefix no longer saves the other prefixes with it.</li>
-    <li><strong>2026-11-09.</strong> A Clear button next to the search box empties it in one click.</li>
   </ul>
   <details class="news-older">
-    <summary style="cursor: pointer; color: var(--muted)">Earlier changes (1)</summary>
+    <summary style="cursor: pointer; color: var(--muted)">Earlier changes (2)</summary>
     <ul>
+      <li><strong>2026-11-09.</strong> A Clear button next to the search box empties it in one click.</li>
       <li><strong>2026-11-09.</strong> This page went live, listing the game's global variables and quests, grouped and searchable.</li>
     </ul>
   </details>
