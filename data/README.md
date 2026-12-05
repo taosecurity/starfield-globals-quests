@@ -12,11 +12,17 @@ The data was read from Starfield game version 1.16.244.0.
 - `quests.json` and `quests.csv` hold every quest the page lists (2,727 rows).
 - `quest-stages.json` and `quest-stages.csv` hold every quest stage the page lists (20,688 rows).
 
-The JSON files are one object with the keys `game_version`, `generated` (the date the files were made), `source` (the page address), `fields` (a one-sentence description of every field) and `rows` (the list of records). The CSV files hold the same rows in UTF-8 with a header row. Where a field is a list, the CSV joins its values with a semicolon and a space (`; `).
+Each JSON file is one object with the keys `game_version`, `generated` (the date the files were made), `source` (the page address), `fields` (a one-sentence description of every field) and `rows` (the list of records). Each CSV file holds the same rows in UTF-8 with a header row.
+
+Where a field is a list, the JSON file holds a real list. The CSV file joins the values with a semicolon and a space (`; `), and splitting the cell on that text recovers the list.
+
+Yes-or-no fields appear as `true` or `false` in the JSON files and as the text `true` or `false` in the CSV files. A value that does not apply appears as an empty string (or an empty list) in the JSON files and as an empty cell in the CSV files.
+
+Some text cells start with a plus sign, a minus sign, an equals sign or an at sign. Spreadsheet programs may read such cells as formulas, so import the CSV files with every column set to text, or use the JSON files instead. The data itself is not altered.
 
 ## Every global variable the page lists
 
-Each row is one global variable. In the JSON file, `used_by_quests` is a list. In the CSV file its values are joined with a semicolon and a space.
+Each row is one global variable.
 
 | Field | Meaning |
 | --- | --- |
@@ -75,4 +81,4 @@ Only names, FormIDs, Editor IDs, values and developer notes are included. No gam
 
 ## License
 
-These files are released under the MIT License, the same license as the rest of this repository (see the LICENSE file in the repository root).
+The data is released under the MIT License. The full text is in the LICENSE file at https://github.com/taosecurity/starfield-globals-quests/blob/main/LICENSE.
